@@ -105,6 +105,11 @@ a:focus-visible {
   font-size: 13px;
 }
 
+.credit {
+  margin: 20px 0 0;
+  text-align: center;
+}
+
 nav {
   display: flex;
   justify-content: center;
