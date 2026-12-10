@@ -73,9 +73,16 @@ h1 {
 
 .availability {
   margin: 36px 0 0;
-  color: #929e96;
-  font-size: 12px;
-  line-height: 1.6;
+}
+
+.app-store-badge {
+  display: inline-flex;
+}
+
+.app-store-badge svg {
+  display: block;
+  height: 48px;
+  width: auto;
 }
 
 a {
